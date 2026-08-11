@@ -1,6 +1,12 @@
 #include<iostream>
 using namespace std;
 int main(){
-    return 0;
-    
+    int n;
+    cout << "enter n ";
+    cin >> n;
+    for (int i = 1; i <= 10;i++){
+        cout << "hello world"<<endl;
+    }
+        return 0;
+
 }
